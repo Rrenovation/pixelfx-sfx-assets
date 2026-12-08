@@ -1,0 +1,1181 @@
+[
+  {
+    "name": "alien_growl",
+    "says": "an alien creature growling",
+    "things": [
+      "alien creature growl",
+      "alien growl",
+      "alien creature",
+      "alien screech"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "avalanche",
+    "says": "an avalanche roaring down a mountain",
+    "things": [
+      "avalanche",
+      "snow avalanche",
+      "rockslide",
+      "landslide"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "banshee_scream",
+    "says": "a banshee's wailing scream",
+    "things": [
+      "banshee scream",
+      "banshee wail",
+      "banshee screaming"
+    ],
+    "space": "cathedral",
+    "sketch": true
+  },
+  {
+    "name": "barrier_break",
+    "says": "a magic barrier shattering",
+    "things": [
+      "magic barrier breaking",
+      "barrier breaking",
+      "magic shield shattering",
+      "barrier shattering"
+    ],
+    "space": "hall",
+    "sketch": false
+  },
+  {
+    "name": "basketball",
+    "says": "a basketball dribbled on a court",
+    "things": [
+      "basketball",
+      "basketball bouncing",
+      "dribbling a basketball",
+      "basketball dribble"
+    ],
+    "space": "hall",
+    "sketch": false
+  },
+  {
+    "name": "blaster_reload",
+    "says": "a sci-fi blaster reloaded and charging",
+    "things": [
+      "blaster reloading",
+      "blaster reload",
+      "sci-fi gun reload",
+      "laser gun reload"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "blocks_falling",
+    "says": "a tower of wooden toy blocks falling over",
+    "things": [
+      "toy blocks falling",
+      "building blocks falling",
+      "tower of blocks falling",
+      "wooden blocks falling"
+    ],
+    "space": "room",
+    "sketch": false
+  },
+  {
+    "name": "bowling_strike",
+    "says": "a bowling ball rolling and striking the pins",
+    "things": [
+      "bowling strike",
+      "bowling pins",
+      "bowling ball"
+    ],
+    "space": "studio",
+    "sketch": false
+  },
+  {
+    "name": "campfire_wind",
+    "says": "a campfire in the wind",
+    "things": [
+      "campfire wind",
+      "windy campfire",
+      "campfire in the wind",
+      "fire in the wind"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "cannon",
+    "says": "a cannon firing",
+    "things": [
+      "cannon",
+      "cannon firing",
+      "cannon shot",
+      "cannon blast"
+    ],
+    "space": "hall",
+    "sketch": false
+  },
+  {
+    "name": "car_crash",
+    "says": "a car crashing",
+    "things": [
+      "car crash",
+      "car crashing",
+      "car accident",
+      "cars colliding"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "car_on_gravel",
+    "says": "a car driving slowly over gravel",
+    "things": [
+      "car on gravel",
+      "car driving on gravel",
+      "tyres on gravel",
+      "car pulling up on gravel"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "castle_gate",
+    "says": "a castle gate being raised",
+    "things": [
+      "castle gate opening",
+      "castle gate",
+      "portcullis",
+      "portcullis opening"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "catapult",
+    "says": "a catapult released",
+    "things": [
+      "catapult launching",
+      "catapult",
+      "trebuchet",
+      "catapult firing"
+    ],
+    "space": "room",
+    "sketch": true
+  },
+  {
+    "name": "champagne",
+    "says": "a champagne cork popping and the wine poured",
+    "things": [
+      "champagne",
+      "champagne opening",
+      "champagne pouring",
+      "popping champagne"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "clockwork",
+    "says": "a clockwork mechanism turning",
+    "things": [
+      "clockwork gears turning",
+      "clockwork",
+      "gears turning",
+      "clockwork mechanism"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "creaky_ship",
+    "says": "a wooden ship creaking at sea",
+    "things": [
+      "creaky ship",
+      "ship creaking",
+      "creaking ship",
+      "wooden ship creaking"
+    ],
+    "space": "room",
+    "sketch": false
+  },
+  {
+    "name": "creature_steps",
+    "says": "the footsteps of a creature with claws",
+    "things": [
+      "creature footsteps",
+      "creature steps",
+      "monster footsteps",
+      "beast footsteps"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "crowd_gasp",
+    "says": "a crowd gasping in surprise",
+    "things": [
+      "crowd gasp",
+      "crowd gasping",
+      "audience gasp",
+      "audience gasping"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "cryo_pod",
+    "says": "a cryo pod unlocking and opening with a rush of cold steam",
+    "things": [
+      "cryo pod opening",
+      "cryo pod",
+      "cryogenic pod",
+      "stasis pod opening"
+    ],
+    "space": "studio",
+    "sketch": true
+  },
+  {
+    "name": "desk_fan",
+    "says": "a desk fan running",
+    "things": [
+      "desk fan",
+      "electric fan",
+      "fan humming",
+      "fan running",
+      "ceiling fan"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "dog_growl",
+    "says": "a dog growling",
+    "things": [
+      "dog growl",
+      "dog growling",
+      "growling dog",
+      "angry dog growl"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "door_slam_hall",
+    "says": "a door slammed in a big hall",
+    "things": [
+      "echoing door slam",
+      "door slam echoing",
+      "door slam hall",
+      "door slammed in a big hall",
+      "door slam cathedral"
+    ],
+    "space": "cathedral",
+    "sketch": false
+  },
+  {
+    "name": "dragon_fire",
+    "says": "a dragon breathing fire",
+    "things": [
+      "dragon breathing fire",
+      "dragon fire",
+      "dragon fire breath",
+      "fire breathing dragon"
+    ],
+    "space": "hall",
+    "sketch": false
+  },
+  {
+    "name": "dragon_roar",
+    "says": "a dragon roaring",
+    "things": [
+      "dragon roar",
+      "dragon roaring",
+      "dragon growl"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "dragon_wings",
+    "says": "a dragon's wings beating",
+    "things": [
+      "dragon wings flapping",
+      "dragon wings",
+      "dragon's wings",
+      "dragon wing beat"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "dungeon_door",
+    "says": "a dungeon door unlocked and creaking open",
+    "things": [
+      "dungeon door opening",
+      "dungeon door",
+      "cell door opening",
+      "prison cell door"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "engine_room",
+    "says": "the engine room of a starship",
+    "things": [
+      "starship engine room",
+      "engine room on a starship",
+      "starship engine"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "evil_laugh",
+    "says": "a villain's evil laugh echoing",
+    "things": [
+      "evil laugh",
+      "villain laugh",
+      "evil laughter",
+      "villain laughing"
+    ],
+    "space": "cathedral",
+    "sketch": false
+  },
+  {
+    "name": "film_projector",
+    "says": "an old film projector running",
+    "things": [
+      "film projector",
+      "old film projector",
+      "movie projector",
+      "projector running"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "fireball_spell",
+    "says": "a fireball spell cast and bursting",
+    "things": [
+      "fireball spell",
+      "fireball",
+      "casting a fireball",
+      "fire spell"
+    ],
+    "space": "room",
+    "sketch": false
+  },
+  {
+    "name": "fireworks",
+    "says": "fireworks bursting in the sky",
+    "things": [
+      "fireworks",
+      "firework",
+      "fireworks exploding",
+      "fireworks display"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "force_field",
+    "says": "a force field humming and crackling",
+    "things": [
+      "force field",
+      "force field buzzing",
+      "force field humming",
+      "energy shield",
+      "energy barrier"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "geiger_counter",
+    "says": "a geiger counter clicking",
+    "things": [
+      "geiger counter",
+      "geiger",
+      "geiger counter clicking"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "ghost_moan",
+    "says": "a ghost moaning",
+    "things": [
+      "ghost moan",
+      "ghost moaning",
+      "ghostly moan",
+      "ghost wailing"
+    ],
+    "space": "cathedral",
+    "sketch": true
+  },
+  {
+    "name": "ghost_passing",
+    "says": "a ghost passing by",
+    "things": [
+      "ghost passing by",
+      "ghost passing",
+      "ghost flying past",
+      "ghost whoosh"
+    ],
+    "space": "cathedral",
+    "sketch": false
+  },
+  {
+    "name": "giant_footsteps",
+    "says": "the footsteps of a giant",
+    "things": [
+      "giant's footsteps",
+      "giant footsteps",
+      "giant walking",
+      "giant steps"
+    ],
+    "space": "hall",
+    "sketch": false
+  },
+  {
+    "name": "goblin_cackle",
+    "says": "a goblin cackling",
+    "things": [
+      "goblin cackle",
+      "goblin cackling",
+      "goblin laughing",
+      "goblin laugh"
+    ],
+    "space": "room",
+    "sketch": false
+  },
+  {
+    "name": "goblin_death",
+    "says": "a goblin's dying shriek and its fall",
+    "things": [
+      "goblin dying",
+      "goblin death",
+      "goblin death scream",
+      "dying goblin"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "heartbeat_faster",
+    "says": "a heartbeat getting faster",
+    "things": [
+      "heartbeat getting faster",
+      "heartbeat speeding up",
+      "heartbeat faster",
+      "racing heartbeat"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "helicopter_landing",
+    "says": "a helicopter landing",
+    "things": [
+      "helicopter landing",
+      "helicopter lands",
+      "helicopter touching down"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "ice_cracking",
+    "says": "ice cracking on a frozen lake",
+    "things": [
+      "ice cracking on a lake",
+      "lake ice cracking",
+      "frozen lake cracking",
+      "ice cracking lake"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "ice_spell",
+    "says": "an ice spell freezing its target",
+    "things": [
+      "ice spell",
+      "frost spell",
+      "freezing spell",
+      "ice magic"
+    ],
+    "space": "hall",
+    "sketch": false
+  },
+  {
+    "name": "jet_flyover",
+    "says": "a jet flying overhead",
+    "things": [
+      "jet flying over",
+      "jet flyover",
+      "jet overhead",
+      "plane flying over"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "laptop_lid",
+    "says": "a laptop lid closing",
+    "things": [
+      "laptop lid closing",
+      "laptop lid",
+      "closing a laptop",
+      "laptop closing",
+      "laptop shut"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "laser_door",
+    "says": "a laser door switching off and sliding open",
+    "things": [
+      "laser door",
+      "laser gate",
+      "laser barrier"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "lightning_spell",
+    "says": "a lightning spell striking",
+    "things": [
+      "lightning spell",
+      "lightning bolt spell",
+      "casting lightning",
+      "lightning magic"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "lightsaber_swing",
+    "says": "a lightsaber swinging",
+    "things": [
+      "lightsaber",
+      "lightsaber swing",
+      "light saber",
+      "laser sword"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "logs_tumbling",
+    "says": "a pile of logs tumbling down",
+    "things": [
+      "logs tumbling",
+      "logs falling",
+      "firewood falling",
+      "pile of logs falling"
+    ],
+    "space": "room",
+    "sketch": false
+  },
+  {
+    "name": "machine_gun",
+    "says": "a machine gun firing a burst",
+    "things": [
+      "machine gun burst",
+      "machine gun",
+      "machine gun firing",
+      "automatic rifle"
+    ],
+    "space": "room",
+    "sketch": false
+  },
+  {
+    "name": "magic_portal",
+    "says": "a magic portal opening",
+    "things": [
+      "magic portal",
+      "portal opening",
+      "portal opens"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "marbles_pouring",
+    "says": "marbles pouring onto a table",
+    "things": [
+      "marbles pouring",
+      "marbles spilling",
+      "pouring marbles",
+      "spilled marbles"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "measuring_tape",
+    "says": "a measuring tape snapping back",
+    "things": [
+      "measuring tape",
+      "tape measure",
+      "tape measure snapping back",
+      "measuring tape snapping back"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "mech_steps",
+    "says": "a giant robot walking, steel feet and servos",
+    "things": [
+      "giant robot walking",
+      "mech walking",
+      "giant robot footsteps",
+      "mech footsteps"
+    ],
+    "space": "hall",
+    "sketch": false
+  },
+  {
+    "name": "monster_growl",
+    "says": "a monster growling",
+    "things": [
+      "monster growl",
+      "monster growling",
+      "beast growl",
+      "beast growling"
+    ],
+    "space": "room",
+    "sketch": false
+  },
+  {
+    "name": "orc_grunt",
+    "says": "an orc grunting",
+    "things": [
+      "orc grunt",
+      "orc grunting",
+      "troll grunt",
+      "ogre grunt"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "plasma_shot",
+    "says": "a plasma gun shot",
+    "things": [
+      "plasma shot",
+      "plasma gun",
+      "plasma blast",
+      "plasma cannon"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "potion_drink",
+    "says": "a potion uncorked and drunk",
+    "things": [
+      "drinking a potion",
+      "potion drinking",
+      "drinking potion",
+      "potion"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "printer",
+    "says": "a printer printing a page",
+    "things": [
+      "printer printing",
+      "printer",
+      "printing a page",
+      "inkjet printer"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "punch_whoosh",
+    "says": "a whoosh and then a punch landing",
+    "things": [
+      "punch with a whoosh",
+      "whoosh and punch",
+      "whoosh before a punch",
+      "punch whoosh"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "ricochet",
+    "says": "a bullet ricocheting",
+    "things": [
+      "bullet ricochet",
+      "ricochet",
+      "ricocheting bullet"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "robot_arm",
+    "says": "a robot arm moving, its servos whirring",
+    "things": [
+      "robot arm moving",
+      "robot arm",
+      "servo motor",
+      "servo whirring",
+      "robotic arm"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "robot_power_down",
+    "says": "a robot powering down",
+    "things": [
+      "robot powering down",
+      "robot power down",
+      "robot shutting down",
+      "machine powering down"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "rocket_launch",
+    "says": "a rocket launching",
+    "things": [
+      "rocket launch",
+      "rocket launching",
+      "rocket taking off",
+      "rocket liftoff"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "rocks_tumbling",
+    "says": "rocks tumbling down a slope",
+    "things": [
+      "rocks tumbling",
+      "rocks tumbling down",
+      "falling rocks",
+      "stones tumbling down"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "sanding_wood",
+    "says": "sanding wood by hand",
+    "things": [
+      "sanding wood",
+      "sandpaper",
+      "sanding a board",
+      "sanding a plank"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "seagull",
+    "says": "a seagull crying",
+    "things": [
+      "seagull",
+      "seagull cry",
+      "seagull crying",
+      "seagulls",
+      "gull crying"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "shield_hit",
+    "says": "an energy shield taking a hit",
+    "things": [
+      "energy shield hit",
+      "energy shield being hit",
+      "force field hit",
+      "force field impact"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "shield_up",
+    "says": "an energy shield going up",
+    "things": [
+      "energy shield going up",
+      "energy shield powering up",
+      "force field going up",
+      "shield powering up"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "skeleton_rattle",
+    "says": "a skeleton rattling its bones",
+    "things": [
+      "skeleton rattling",
+      "skeleton rattle",
+      "bones rattling",
+      "rattling bones"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "slot_machine",
+    "says": "a slot machine: the lever, the reels and coins paying out",
+    "things": [
+      "slot machine",
+      "one-armed bandit",
+      "fruit machine"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "spaceship_door",
+    "says": "a spaceship door sliding open",
+    "things": [
+      "spaceship door",
+      "sci-fi door",
+      "starship door",
+      "spaceship door opening"
+    ],
+    "space": "studio",
+    "sketch": false
+  },
+  {
+    "name": "spaceship_flyby",
+    "says": "a spaceship flying past",
+    "things": [
+      "spaceship flying past",
+      "spaceship flyby",
+      "spaceship passing",
+      "spaceship flying by",
+      "starship flying past",
+      "ufo flying past"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "spaceship_landing",
+    "says": "a spaceship coming down and landing",
+    "things": [
+      "spaceship landing",
+      "spacecraft landing",
+      "spaceship touching down"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "spaceship_takeoff",
+    "says": "a spaceship powering up and taking off",
+    "things": [
+      "spaceship taking off",
+      "spaceship takeoff",
+      "spacecraft taking off",
+      "spaceship launch"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "spell_impact",
+    "says": "a magic spell hitting its target",
+    "things": [
+      "spell impact",
+      "magic impact",
+      "spell hitting",
+      "magic blast"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "staple_gun",
+    "says": "a staple gun firing",
+    "things": [
+      "staple gun",
+      "stapling gun",
+      "staple gun firing",
+      "stapler gun"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "stomach_growl",
+    "says": "a stomach growling",
+    "things": [
+      "stomach growl",
+      "stomach growling",
+      "stomach rumble",
+      "tummy rumble",
+      "belly rumbling"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "stone_door",
+    "says": "a giant stone door grinding open",
+    "things": [
+      "stone door opening",
+      "stone door",
+      "giant stone door",
+      "heavy stone door"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "sword_on_shield",
+    "says": "a sword hitting a shield",
+    "things": [
+      "sword hitting a shield",
+      "sword on shield",
+      "sword hits shield",
+      "sword shield"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "thunder_far",
+    "says": "thunder rolling far away",
+    "things": [
+      "thunder rolling far away",
+      "thunder far away",
+      "far thunder",
+      "thunder in the distance"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "time_travel",
+    "says": "a time travel whoosh",
+    "things": [
+      "time travel whoosh",
+      "time travel",
+      "time warp"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "tornado",
+    "says": "a tornado roaring",
+    "things": [
+      "tornado",
+      "twister",
+      "tornado passing"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "tractor_beam",
+    "says": "a tractor beam pulling something up",
+    "things": [
+      "tractor beam",
+      "tractor beam pulling",
+      "abduction beam"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "typewriter_return",
+    "says": "a typewriter: a few keys and the carriage return",
+    "things": [
+      "typewriter carriage return",
+      "carriage return",
+      "typewriter return"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "ufo_hover",
+    "says": "a ufo hovering",
+    "things": [
+      "ufo hovering",
+      "ufo",
+      "flying saucer",
+      "alien ship hovering"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "vampire_hiss",
+    "says": "a vampire hissing",
+    "things": [
+      "vampire hiss",
+      "vampire hissing",
+      "vampire"
+    ],
+    "space": "room",
+    "sketch": true
+  },
+  {
+    "name": "vending_machine",
+    "says": "a vending machine dropping a can",
+    "things": [
+      "vending machine",
+      "vending machine dropping a can",
+      "soda machine",
+      "drink machine"
+    ],
+    "space": null,
+    "sketch": true
+  },
+  {
+    "name": "warp_drive",
+    "says": "a warp drive charging up",
+    "things": [
+      "warp drive",
+      "warp drive charging",
+      "warp drive charging up",
+      "hyperdrive",
+      "hyperdrive charging"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "waterfall",
+    "says": "a waterfall",
+    "things": [
+      "waterfall",
+      "waterfall roaring",
+      "falling water"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "welding_torch",
+    "says": "a welding torch burning",
+    "things": [
+      "welding torch",
+      "welding",
+      "welder",
+      "arc welding"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "werewolf_howl",
+    "says": "a werewolf howling",
+    "things": [
+      "werewolf howl",
+      "werewolf howling",
+      "werewolf"
+    ],
+    "space": "hall",
+    "sketch": false
+  },
+  {
+    "name": "whale_call",
+    "says": "a whale calling under water",
+    "things": [
+      "whale call",
+      "whale song",
+      "whale calling",
+      "whale singing"
+    ],
+    "space": "cathedral",
+    "sketch": true
+  },
+  {
+    "name": "wind_up_toy",
+    "says": "a wind-up toy wound and whirring off",
+    "things": [
+      "wind-up toy",
+      "wind up toy",
+      "clockwork toy",
+      "winding a toy"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "wizard_staff",
+    "says": "a wizard's staff struck on a stone floor",
+    "things": [
+      "wizard's staff hitting stone",
+      "wizard staff",
+      "staff hitting stone",
+      "staff struck on stone"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "wolf_pack",
+    "says": "a pack of wolves howling",
+    "things": [
+      "wolf pack howling",
+      "wolf pack",
+      "wolves howling",
+      "pack of wolves"
+    ],
+    "space": "hall",
+    "sketch": true
+  },
+  {
+    "name": "woodpecker",
+    "says": "a woodpecker pecking on a tree",
+    "things": [
+      "woodpecker",
+      "woodpecker pecking",
+      "woodpecker drumming"
+    ],
+    "space": null,
+    "sketch": false
+  },
+  {
+    "name": "zombie_groan",
+    "says": "a zombie groaning",
+    "things": [
+      "zombie groan",
+      "zombie groaning",
+      "zombie moan",
+      "zombie"
+    ],
+    "space": "room",
+    "sketch": false
+  },
+  {
+    "name": "zombie_horde",
+    "says": "a horde of zombies groaning",
+    "things": [
+      "zombie horde",
+      "horde of zombies",
+      "zombie crowd",
+      "crowd of zombies"
+    ],
+    "space": "hall",
+    "sketch": false
+  }
+]

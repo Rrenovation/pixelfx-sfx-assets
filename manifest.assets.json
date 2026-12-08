@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "1.0.0",
+  "sampleRate": 48000,
+  "totalFiles": 1109,
+  "totalBytes": 32007398,
+  "modelCount": 998,
+  "packs": {
+    "core": {
+      "zip": "pixelfx-sfx-core-v1.0.0.zip",
+      "modelCount": 536,
+      "bytes": 13340080,
+      "sha256": "d13774267e7fe3099c04342f12a082b698c8aef0311ca7b7c55fb7073f9759bc"
+    },
+    "full": {
+      "zip": "pixelfx-sfx-full-v1.0.0.zip",
+      "modelCount": 998,
+      "bytes": 32145556,
+      "sha256": "04028093ab0b81a09ef915f6ccdec5bd65ba5f889d089bdfcb3ddf3ebadbd8b7"
+    }
+  },
+  "mirrors": [
+    "https://cdn.jsdelivr.net/gh/Rrenovation/pixelfx-sfx-assets@v1.0.0/",
+    "https://rrenovation.github.io/pixelfx-sfx-assets/"
+  ],
+  "releaseBase": "https://github.com/Rrenovation/pixelfx-sfx-assets/releases/download/v1.0.0/"
+}
